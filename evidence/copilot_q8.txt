@@ -1,0 +1,20 @@
+Start Over
+
+Please answer only; do not edit files. For kNN, explain normalization, collapsing categories, and dummy variables in three short sentences. Does astype("category") actually collapse categories, and should a scaler be fitted before or after the train/test split?
+
+12:51 AM
+Copilot Fusion selected MAI Code 2 Flash because it was the best choice out of the models available in your plan.
+
+For kNN, normalize numeric features to prevent large-scale variables from dominating distances.
+
+astype("category") labels values but does not merge/collapse categories; collapsing must be done explicitly.
+
+Create dummy variables from categoricals after collapsing/encoding, and fit the scaler only on training data before applying it to test data.
+
+12:51 AM
+•
+Copilot Fusion (mai-code-2-flash) • 0.2 credits
+•
+8s
+
+Please answer only; do not edit files. For kNN, explain normalization, collapsing categories, and dummy variables in three short sentences. Does astype("category") actually collapse categories, and should a scaler be fitted before or after the train/test split?

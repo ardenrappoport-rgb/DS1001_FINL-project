@@ -1,3 +1,17 @@
+# Completed final project — Arden Rappoport
+
+- [Submission PDF (6 pages)](report/Final%20Project%20-%20Arden%20Rappoport.pdf)
+- [Editable Word report](report/Final%20Project%20-%20Arden%20Rappoport.docx)
+- [Executed notebook](Final_Project_Notebook.ipynb)
+- Results are saved in results/, figures in images/, and actual Codespace/Copilot evidence in evidence/.
+
+The notebook was executed successfully in the project Codespace. Among ten tested odd k values, k=9 achieved 88.2764% accuracy, but the no-signup baseline achieved 88.1504% and signup recall was only 8.12%. This is an exploratory classroom comparison, not a deployment-ready model: k was selected on the test set, duration is unavailable before the call, and subgroup fairness requires further evaluation.
+
+To reproduce, create/activate a Python environment, install requirements.txt, select that environment as the notebook kernel, and run all cells from the repository root. The data path is data/raw/bank_final.csv. Codespace used Python 3.14 and Fairlearn 0.15.0.
+
+Prepared with AI assistance for code, analysis, and report drafting. Real Copilot exchanges are retained; personal takeaway wording should be reviewed by the student. No Canvas submission is implied.
+
+---
 # DS1001_FINL-project
 
 ## Column Descriptions

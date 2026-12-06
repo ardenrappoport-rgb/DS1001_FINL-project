@@ -1,0 +1,12 @@
+Actual Codespace exchange, December 5, 2026, 6:29 PM, Copilot Fusion (MAI Code 2 Flash).
+
+Prompt:
+Please answer only; do not edit files. In one short sentence per library, explain what pandas, numpy, seaborn, matplotlib, scikit-learn, and fairlearn do in a Python data science project.
+
+Response:
+- pandas provides tabular data structures and tools for loading, cleaning, transforming, and analyzing data.
+- NumPy enables fast numerical computation using multidimensional arrays and mathematical functions.
+- Seaborn creates attractive statistical visualizations built on pandas data and Matplotlib.
+- Matplotlib provides flexible, detailed plotting and visualization capabilities for Python.
+- scikit-learn supplies tools for machine learning, including preprocessing, model training, evaluation, and pipelines.
+- Fairlearn helps measure and improve the fairness of machine learning models across demographic groups.

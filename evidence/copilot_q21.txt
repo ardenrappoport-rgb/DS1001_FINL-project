@@ -1,0 +1,20 @@
+Evaluating classification methods - 1s
+
+Useful alternatives include:
+
+Logistic regression: interpretable baseline for binary signup prediction.
+Decision tree: captures nonlinear thresholds and interactions.
+Random forest: robust ensemble, handles nonlinear patterns and mixed scaling.
+Gradient boosting: often strong for structured/tabular data.
+Support vector machine: effective for nonlinear relationships, but requires scaling.
+Naive Bayes: simple, fast baseline for probabilistic comparison.
+
+Use stratified train/test splitting and cross-validation, as well as precision, recall, F1, ROC-AUC, and confusion matrices—especially if signup outcomes are imbalanced.
+
+12:51 AM
+•
+Copilot Fusion (mai-code-2-flash) • 0.3 credits
+•
+9s
+
+For this project, the target is whether a bank customer signed up for a credit card (binary), using age, balance, duration, contact history, and encoded customer categories. We are comparing kNN models. What other machine learning models could be useful for this analysis? Please answer in at most 90 words and do not edit files.

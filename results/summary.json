@@ -1,0 +1,233 @@
+{
+  "shape": [
+    43628,
+    13
+  ],
+  "numeric_columns": [
+    "age",
+    "balance",
+    "duration",
+    "contactndays",
+    "signed up"
+  ],
+  "feature_count": 28,
+  "best_k": 9,
+  "accuracy": 0.8827641531056613,
+  "baseline": 0.881503552601421,
+  "prevalence": 0.11630145777940772,
+  "positive_count": 5074,
+  "confusion": [
+    [
+      7619,
+      73
+    ],
+    [
+      950,
+      84
+    ]
+  ],
+  "train_count": 34902,
+  "test_count": 8726,
+  "fairlearn_version": "0.15.0",
+  "overall": {
+    "true positive rate": 0.08123791102514506,
+    "false positive rate": 0.009490379615184607,
+    "selection rate": 0.017992207196882878,
+    "count": 8726.0
+  },
+  "race": {
+    "asian": {
+      "true positive rate": 0.07307692307692308,
+      "false positive rate": 0.01059322033898305,
+      "selection rate": 0.018156424581005588,
+      "count": 2148.0
+    },
+    "black": {
+      "true positive rate": 0.09913793103448276,
+      "false positive rate": 0.007579585649317837,
+      "selection rate": 0.017186793306196293,
+      "count": 2211.0
+    },
+    "hispanic": {
+      "true positive rate": 0.08846153846153847,
+      "false positive rate": 0.01166489925768823,
+      "selection rate": 0.02096924510717614,
+      "count": 2146.0
+    },
+    "white": {
+      "true positive rate": 0.0673758865248227,
+      "false positive rate": 0.008251676121712223,
+      "selection rate": 0.01575866726699685,
+      "count": 2221.0
+    }
+  },
+  "gender": {
+    "f": {
+      "true positive rate": 0.07387387387387387,
+      "false positive rate": 0.01053740779768177,
+      "selection rate": 0.0186164100206849,
+      "count": 4351.0
+    },
+    "m": {
+      "true positive rate": 0.08977035490605428,
+      "false positive rate": 0.008470225872689939,
+      "selection rate": 0.017371428571428572,
+      "count": 4375.0
+    }
+  },
+  "race_dpr": 0.7515133323327831,
+  "race_eor": 0.6497772061187927,
+  "gender_dpr": 0.9331245149911817,
+  "gender_eor": 0.8038244353182752,
+  "k_accuracy": {
+    "1": 0.8586981434792574,
+    "3": 0.8768049507219803,
+    "5": 0.8794407517763007,
+    "7": 0.8802429520971808,
+    "9": 0.8827641531056613,
+    "11": 0.8823057529223012,
+    "13": 0.881274352509741,
+    "15": 0.8805867522347008,
+    "17": 0.8807013522805409,
+    "19": 0.8805867522347008
+  },
+  "numeric_summary": {
+    "age": {
+      "count": 43628.0,
+      "mean": 40.91748418446869,
+      "std": 10.617832722397594,
+      "min": 18.0,
+      "25%": 33.0,
+      "50%": 39.0,
+      "75%": 48.0,
+      "max": 95.0
+    },
+    "balance": {
+      "count": 43628.0,
+      "mean": 1356.637686806638,
+      "std": 3042.5896811987413,
+      "min": -8019.0,
+      "25%": 71.0,
+      "50%": 446.0,
+      "75%": 1422.0,
+      "max": 102127.0
+    },
+    "duration": {
+      "count": 43628.0,
+      "mean": 258.2594893187861,
+      "std": 258.3866246871343,
+      "min": 0.0,
+      "25%": 103.0,
+      "50%": 180.0,
+      "75%": 319.0,
+      "max": 4918.0
+    },
+    "contactndays": {
+      "count": 43628.0,
+      "mean": 40.08480792151829,
+      "std": 99.9602802601848,
+      "min": -1.0,
+      "25%": -1.0,
+      "50%": -1.0,
+      "75%": -1.0,
+      "max": 871.0
+    },
+    "signed up": {
+      "count": 43628.0,
+      "mean": 0.11630145777940772,
+      "std": 0.32058974480407754,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    }
+  },
+  "correlations": {
+    "age": {
+      "age": 1.0,
+      "balance": 0.09731322847897415,
+      "duration": -0.004441746911434452,
+      "contactndays": -0.023448475945109487,
+      "signed up": 0.02393648066111021
+    },
+    "balance": {
+      "age": 0.09731322847897415,
+      "balance": 1.0,
+      "duration": 0.020823179339671982,
+      "contactndays": 0.003317631396649826,
+      "signed up": 0.05184995212524461
+    },
+    "duration": {
+      "age": -0.004441746911434452,
+      "balance": 0.020823179339671982,
+      "duration": 1.0,
+      "contactndays": -0.0005894727774511376,
+      "signed up": 0.3943529284886801
+    },
+    "contactndays": {
+      "age": -0.023448475945109487,
+      "balance": 0.003317631396649826,
+      "duration": -0.0005894727774511376,
+      "contactndays": 1.0,
+      "signed up": 0.10157612440921944
+    },
+    "signed up": {
+      "age": 0.02393648066111021,
+      "balance": 0.05184995212524461,
+      "duration": 0.3943529284886801,
+      "contactndays": 0.10157612440921944,
+      "signed up": 1.0
+    }
+  },
+  "category_counts": {
+    "job": {
+      "blue-collar": 9366,
+      "management": 9142,
+      "technician": 7321,
+      "admin.": 5001,
+      "services": 4010,
+      "retired": 2184,
+      "self-employed": 1530,
+      "entrepreneur": 1433,
+      "unemployed": 1259,
+      "housemaid": 1199,
+      "student": 907,
+      "unknown": 276
+    },
+    "marital": {
+      "married": 26241,
+      "single": 12355,
+      "divorced": 5032
+    },
+    "education": {
+      "secondary": 22404,
+      "tertiary": 12863,
+      "primary": 6584,
+      "unknown": 1777
+    },
+    "race": {
+      "white": 11012,
+      "hispanic": 10995,
+      "black": 10898,
+      "asian": 10723
+    },
+    "default": {
+      "no": 42844,
+      "yes": 784
+    },
+    "housing": {
+      "yes": 24231,
+      "no": 19397
+    },
+    "contact": {
+      "cellular": 28295,
+      "unknown": 12523,
+      "telephone": 2810
+    },
+    "gender": {
+      "m": 21889,
+      "f": 21739
+    }
+  }
+}

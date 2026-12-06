@@ -1,0 +1,8 @@
+ardenrappoport_env/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+final_upload.zip
+final_documents.zip
+execution.log
