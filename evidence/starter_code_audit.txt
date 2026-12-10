@@ -1,0 +1,168 @@
+Baseline: UVADS/DS1001_FINL-project commit f72e61ec8721cdffe254843ce9728ccc14afd9b1
+All 59 original cells retained. All original markdown and comments retained.
+All code differences are substitutions in the original placeholders.
+All 23 code cells executed without errors.
+Changed cell numbers (one-based): [12, 14, 15, 17, 19, 22, 24, 27, 29, 31, 36, 38, 42, 46, 52]
+
+--- Original cell 12
++++ Completed cell 12
+@@ -2,4 +2,4 @@
+ # Template:  <variable_name> = pd.read_csv('<path/to/file.csv>')
+ # Example:   students = pd.read_csv('data/students.csv')
+ 
+-____ = pd.read_csv('paste file path here')
++bank = pd.read_csv('data/raw/bank_final.csv')
+--- Original cell 14
++++ Completed cell 14
+@@ -1,4 +1,4 @@
+ #TODO: Replace blanks with variable name
+ 
+-rows, columns = ____.shape
++rows, columns = bank.shape
+ print(f'Number of rows: {rows}, Number of columns: {columns}')
+--- Original cell 15
++++ Completed cell 15
+@@ -1,3 +1,3 @@
+ #TODO: Replace blank with your dataframe variable name
+-num_numeric_columns = ______.select_dtypes(include=['number']).shape[1]
++num_numeric_columns = bank.select_dtypes(include=['number']).shape[1]
+ print(f'Number of numeric columns: {num_numeric_columns}')
+--- Original cell 17
++++ Completed cell 17
+@@ -1,7 +1,7 @@
+ # TODO: Replace blanks with your dataframe variable name
+-numeric_columns = ______.select_dtypes(include=['number']).columns
++numeric_columns = bank.select_dtypes(include=['number']).columns
+ for col in numeric_columns: 
+     plt.figure(figsize=(10, 6))
+-    sns.histplot(______[col], kde=True)
++    sns.histplot(bank[col], kde=True)
+     plt.title(f'Histogram of {col}')
+     plt.show()  
+--- Original cell 19
++++ Completed cell 19
+@@ -1,8 +1,8 @@
+ # TODO: Replace blanks with your dataframe variable name
+-categorical_columns = ______.select_dtypes(include=['object', 'category']).columns
++categorical_columns = bank.select_dtypes(include=['object', 'category']).columns
+ for col in categorical_columns:
+     plt.figure(figsize=(10, 6))
+-    sns.countplot(x=______[col])
++    sns.countplot(x=bank[col])
+     plt.title(f'Bar Chart of {col}')
+     plt.xticks(rotation=45)
+     plt.show()
+--- Original cell 22
++++ Completed cell 22
+@@ -1,10 +1,10 @@
+ # TODO: Replace blanks with your dataframe variable name
+ scaler = MinMaxScaler()
+-______[______.select_dtypes(include=['number']).columns] = scaler.fit_transform(______.select_dtypes(include=['number']))
++bank[bank.select_dtypes(include=['number']).columns] = scaler.fit_transform(bank.select_dtypes(include=['number']))
+ 
+ #TODO: Replace blanks with your dataframe variable name
+-for col in ______.select_dtypes(include=['object']).columns:
+-    ______[col] = ______[col].astype('category')   
++for col in bank.select_dtypes(include=['object']).columns:
++    bank[col] = bank[col].astype('category')   
+ 
+ #TODO: Replace blank with your dataframe variable name
+-______ = pd.get_dummies(______, drop_first=True)
++bank = pd.get_dummies(bank, drop_first=True)
+--- Original cell 24
++++ Completed cell 24
+@@ -1,3 +1,3 @@
+ #TODO: Replace blank with your dataframe variable name
+ print("Number of missing values in each column:")
+-print(______.isnull().sum())
++print(bank.isnull().sum())
+--- Original cell 27
++++ Completed cell 27
+@@ -1,8 +1,8 @@
+ #TODO: Replace 'Variable1' and 'Variable2' with your column names and the blank with your dataframe variable name
+ plt.figure(figsize=(10, 6))
+-sns.scatterplot(x='Variable1', y='Variable2', data=______)  
++sns.scatterplot(x='balance', y='duration', data=bank)  
+ 
+ #TODO: Replace blanks with your variable1 and variable2 names
+-plt.title('Scatterplot of ______ vs ______')
++plt.title('Scatterplot of balance vs duration')
+ plt.savefig('images/scatterplot.png')  # Saves the scatterplot to the images folder
+ plt.show()
+--- Original cell 29
++++ Completed cell 29
+@@ -1,8 +1,8 @@
+ #TODO: Replace 'ContinuousVariable' with your column name and the blank with your dataframe variable name
+ plt.figure(figsize=(10, 6))
+-sns.kdeplot(______['ContinuousVariable'], fill=True)  
++sns.kdeplot(bank['duration'], fill=True)  
+ 
+ #TODO: Replace blank with your continuous variable name
+-plt.title('Density Chart of ______')
++plt.title('Density Chart of duration')
+ plt.savefig('images/density.png')  # Saves the density plot to the images folder
+ plt.show()
+--- Original cell 31
++++ Completed cell 31
+@@ -1,5 +1,5 @@
+ #TODO: Replace blank with your dataframe variable name
+-num_values = ______.select_dtypes(include=['number'])
++num_values = bank.select_dtypes(include=['number'])
+ correlation_matrix = num_values.corr()
+ plt.figure(figsize=(12, 8))
+ sns.heatmap(correlation_matrix, annot=True, fmt='.2f', cmap='coolwarm', square=True)
+--- Original cell 36
++++ Completed cell 36
+@@ -1,3 +1,3 @@
+ # TODO: Replace blanks with your dataframe name and target variable name
+-target_prevalence = _____['_______'].sum()  
++target_prevalence = bank['signed up'].sum()  
+ print(f'Target Prevalence: {target_prevalence}')
+--- Original cell 38
++++ Completed cell 38
+@@ -1,5 +1,5 @@
+ # TODO: Replace blanks with your dataframe name and target variable name
+ 
+ #Remember the structure of these types of functions. Python often orders the arguments in a specific way. The first argument is usually the dataframe, followed by the target variable, and then the features.
+-target = _____['______']  
+-features = ___.drop(columns=['______']) 
++target = bank['signed up']  
++features = bank.drop(columns=['signed up']) 
+--- Original cell 42
++++ Completed cell 42
+@@ -2,7 +2,7 @@
+ 
+ accuracy_results = {}
+ 
+-for k in range(_____, _____):  
++for k in range(1, 11):  
+     knn_model = KNeighborsClassifier(n_neighbors=k)
+     knn_model.fit(X_train, y_train)
+     accuracy = knn_model.score(X_test, y_test)
+--- Original cell 46
++++ Completed cell 46
+@@ -1,6 +1,6 @@
+ # TODO: Replace blanks with your best k value
+ 
+-best_k = ______
++best_k = 2
+ knn_model = KNeighborsClassifier(n_neighbors=best_k)
+ knn_model.fit(X_train, y_train)
+ y_pred = knn_model.predict(X_test)  
+--- Original cell 52
++++ Completed cell 52
+@@ -11,12 +11,12 @@
+     metrics=my_metrics,
+     y_true=y_test,
+     y_pred=y_pred,
+-    sensitive_features=X_test['___']  # Replace with your first protected class
++    sensitive_features=X_test['race_white']  # Replace with your first protected class
+ )
+ 
+ mf_gender = MetricFrame(
+     metrics=my_metrics,
+     y_true=y_test,
+     y_pred=y_pred,
+-    sensitive_features=X_test['___']  # Replace second protected class 
++    sensitive_features=X_test['gender_m']  # Replace second protected class 
+ )  

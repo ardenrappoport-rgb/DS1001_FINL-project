@@ -5,9 +5,9 @@
 - [Executed notebook](Final_Project_Notebook.ipynb)
 - Results are saved in results/, figures in images/, and actual Codespace/Copilot evidence in evidence/.
 
-The notebook was executed successfully in the project Codespace. Among ten tested odd k values, k=9 achieved 88.2764% accuracy, but the no-signup baseline achieved 88.1504% and signup recall was only 8.12%. This is an exploratory classroom comparison, not a deployment-ready model: k was selected on the test set, duration is unavailable before the call, and subgroup fairness requires further evaluation.
+The notebook was restored to the original course starter, with only the requested placeholder substitutions. All 23 code cells executed successfully. The comparison in evidence/starter_code_audit.txt verifies that original code outside placeholders, comments, markdown, and cell order are preserved. The supplied two-argument loop tests k=1 through 10; k=2 has the highest accuracy (88.4369%), versus an 88.1504% no-signup baseline, with 11.70% signup recall. Even k values permit vote ties; k=9 is the strongest tested odd alternative. Scaling remains before the split, as provided. The starter's prevalence sum prints 5,074 positive cases rather than a proportion. The MetricFrame race table uses race_white (White versus other); the supplied race ratio block uses all race dummy columns. These limitations are discussed rather than changing the supplied code.
 
-To reproduce, create/activate a Python environment, install requirements.txt, select that environment as the notebook kernel, and run all cells from the repository root. The data path is data/raw/bank_final.csv. Codespace used Python 3.14 and Fairlearn 0.15.0.
+To reproduce, create/activate a Python environment, install requirements.txt, select that environment as the notebook kernel, and run all cells from the repository root. The data path is data/raw/bank_final.csv. Codespace used Python 3.14, pandas 2.3.3, and Fairlearn 0.15.0. pandas 2.3.3 preserves the object dtype expected by the supplied categorical chart loop; pandas 3 defaults to str and skips those charts with the unchanged selector.
 
 Prepared with AI assistance for code, analysis, and report drafting. Real Copilot exchanges are retained; personal takeaway wording should be reviewed by the student. No Canvas submission is implied.
 
